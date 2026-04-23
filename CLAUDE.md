@@ -89,7 +89,7 @@ npx tsc --noEmit
 - Settings: totalRounds (3-10, default 5), spectatorsCanVote
 - Current phase tracking: currentRound, currentPhase ("build" | "guess" | "reveal")
 - phaseEndsAt timestamp for client synchronization
-- Auto-cleanup after 25 minutes of inactivity
+- Auto-cleanup after 15 minutes of inactivity
 
 **players**
 - Linked to room via roomId

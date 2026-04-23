@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  /* SMEG Fridge Color Palette */
+  --fridge: #B8E0D2;
+  --magnet-coral: #FFB5A7;
+  --magnet-lavender: #E2D1F9;
+  --magnet-yellow: #FFEAA7;
+  --magnet-sky-blue: #A8D8EA;
+  --magnet-peach: #FFCDB2;
+  --text-dark: #2D3436;
+  --accent: #FDF6E3;
+  --shadow-gray: #D1D5DB;
+
+  /* Default theme variables */
+  --background: var(--fridge);
+  --foreground: var(--text-dark);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-fridge: var(--fridge);
+  --color-magnet-coral: var(--magnet-coral);
+  --color-magnet-lavender: var(--magnet-lavender);
+  --color-magnet-yellow: var(--magnet-yellow);
+  --color-magnet-sky-blue: var(--magnet-sky-blue);
+  --color-magnet-peach: var(--magnet-peach);
+  --color-text-dark: var(--text-dark);
+  --color-accent: var(--accent);
+  --color-shadow-gray: var(--shadow-gray);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
